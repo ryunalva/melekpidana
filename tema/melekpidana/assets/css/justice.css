@@ -1,0 +1,55 @@
+/* Halaman Bantuan Hukum: kartu terkelompok dan Dewi Keadilan beranimasi */
+
+/* Tata letak dua kolom */
+.page-wrap--justice .page-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+@media (max-width: 980px) { .page-wrap--justice .page-split { grid-template-columns: minmax(0, 1fr); } }
+
+/* Kartu */
+.prose--cards { max-width: none; }
+.prose--cards > p:first-child { max-width: 38rem; margin-bottom: 2rem; font-size: 1.22rem; line-height: 1.6; color: var(--ink); }
+.prose--cards ul { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15.5rem, 1fr)); gap: 1rem; counter-reset: card; }
+.prose--cards ul li { counter-increment: card; position: relative; margin: 0; padding: 1.4rem 1.25rem 1.3rem; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; font: 400 .98rem/1.6 var(--font-sans); color: var(--ink-soft); transition: border-color .25s, transform .3s var(--ease), box-shadow .3s; }
+.prose--cards ul li::before { content: counter(card, decimal-leading-zero); display: block; margin-bottom: .9rem; font: 500 1.1rem/1 var(--font-display); letter-spacing: .12em; color: var(--gold-text); }
+.prose--cards ul li::after { content: ""; position: absolute; left: 1.25rem; right: 1.25rem; top: 0; height: 2px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
+.prose--cards ul li:hover { border-color: var(--gold-text); transform: translateY(-3px); box-shadow: var(--shadow); }
+.prose--cards ul li:hover::after { transform: scaleX(1); }
+.prose--cards ul li > strong:first-child { display: block; margin-bottom: .45rem; font: 600 1.12rem/1.3 var(--font-serif); color: var(--ink); }
+.prose--cards > p:not(:first-child) { margin: 0 0 1rem; padding: 1.1rem 1.25rem; background: var(--surface-2); border-left: 3px solid var(--gold-text); border-radius: 2px; font: 400 1rem/1.6 var(--font-sans); color: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+	@supports (animation-timeline: view()) {
+		.prose--cards ul li, .prose--cards > p { animation: card-in linear backwards; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+		@keyframes card-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+	}
+}
+
+/* Dewi Keadilan */
+.justice { position: sticky; top: 6rem; padding: 1.5rem 1rem 0; background: var(--night); border: 1px solid var(--night-line); border-radius: 4px; overflow: hidden; }
+@media (max-width: 980px) { .justice { position: static; max-width: 20rem; margin: 2rem auto 0; } }
+.justice-svg { display: block; width: 100%; height: auto; }
+.j-fill { fill: var(--night-2); stroke: var(--gold); stroke-width: 1.6; stroke-linejoin: round; }
+.j-line { fill: none; stroke: var(--gold); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.j-beamline { stroke: var(--gold); stroke-width: 3; stroke-linecap: round; }
+.j-band { fill: var(--gold); }
+.j-halo { fill: none; stroke: var(--night-line); stroke-width: 1; }
+.j-halo2 { stroke-dasharray: 2 6; }
+.j-arm-o { fill: none; stroke: var(--gold); stroke-width: 17; stroke-linecap: round; }
+.j-arm-i { fill: none; stroke: var(--night-2); stroke-width: 13.5; stroke-linecap: round; }
+.j-blade { fill: var(--on-night); opacity: .92; }
+.j-glint { fill: none; stroke: var(--gold); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 12 100; stroke-dashoffset: 12; opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+	.j-figure { animation: j-float 7s ease-in-out infinite; }
+	.j-beam { transform-origin: 100px 80px; animation: j-tilt 6s ease-in-out infinite; }
+	.j-pan-l { transform-origin: 40px 80px; animation: j-tilt-r 6s ease-in-out infinite; }
+	.j-pan-r { transform-origin: 160px 80px; animation: j-tilt-r 6s ease-in-out infinite; }
+	.j-gown { transform-origin: 230px 140px; animation: j-sway 5.5s ease-in-out infinite; }
+	.j-tail { transform-origin: 250px 97px; animation: j-flutter 2.6s ease-in-out infinite; }
+	.j-glint { animation: j-glint 4.5s linear infinite; }
+	.j-halo { animation: j-pulse 6s ease-in-out infinite; }
+}
+@keyframes j-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes j-tilt { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+@keyframes j-tilt-r { 0%, 100% { transform: rotate(5deg); } 50% { transform: rotate(-5deg); } }
+@keyframes j-sway { 0%, 100% { transform: skewX(-1.4deg); } 50% { transform: skewX(1.4deg); } }
+@keyframes j-flutter { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(6deg); } }
+@keyframes j-glint { 0% { stroke-dashoffset: 12; opacity: 0; } 12% { opacity: 1; } 55% { stroke-dashoffset: -100; opacity: 1; } 62%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+@keyframes j-pulse { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }

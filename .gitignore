@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.pem
+*.key
+*.log
+*.zip
+ollama-models/
+Thumbs.db
+.DS_Store
