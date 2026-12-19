@@ -25,7 +25,8 @@ Tema butuh WordPress 6.3 atau lebih baru.
 Chatbot hanya tampil kalau alamat situs `localhost` atau `127.0.0.1`.
 
 1. Pasang Python **3.12.10** (samakan minor-nya, mis. 3.12.x; centang *Add python.exe to PATH*) dan Ollama (https://ollama.com).
-2. Unduh dua model. Keduanya wajib, dan embedding harus persis `embeddinggemma` karena data vektor dibuat dengannya:3. Di folder `rag-melekpidana` jalankan `setup.bat` **sekali** (butuh internet, beberapa menit).
+2. Unduh dua model. Keduanya wajib, dan embedding harus persis `embeddinggemma` karena data vektor dibuat dengannya: `ollama pull qwen3:1.7b` dan `ollama pull embeddinggemma`.
+3. Di folder `rag-melekpidana` jalankan `setup.bat` **sekali** (butuh internet, beberapa menit).
 4. Jalankan `start.bat` setiap kali mau memakai chatbot, dan biarkan jendelanya terbuka.
 5. **Jangan jalankan `ingest.bat`.** Data vektor sudah ikut di `chroma_data`, jadi pesan "jalankan ingest.bat" di akhir `setup.bat` boleh diabaikan. Ingest hanya perlu kalau kamu menambah dokumen baru di folder `docs`.
 6. Buka http://localhost/melekpidana/ (bukan alamat lain) dan klik **Tanya kasusmu**.
