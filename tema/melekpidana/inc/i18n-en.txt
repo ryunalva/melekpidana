@@ -1,0 +1,438 @@
+# Kamus terjemahan manual MelekPidana. Format satu baris: teks Indonesia | teks Inggris
+# Teks Indonesia harus sama persis dengan yang tampil di situs. Baris yang diawali # diabaikan.
+MelekPidana | MelekPidana
+Paham pasal, tahu hakmu. | Know the law, know your rights.
+Lewati ke konten | Skip to content
+Dasar Hukum | Legal Basis
+Topik | Topics
+Pendapat Ahli | Expert Opinions
+Bantuan Hukum | Legal Aid
+Tanya kasusmu | Ask about your case
+Jelajahi | Explore
+Topik pidana | Criminal law topics
+Pilih satu topik untuk membaca aturan, hak, dan langkah yang bisa diambil. | Pick a topic to read about the rules, your rights, and the steps you can take.
+Pidana atau perdata? | Criminal or civil?
+Hak Tersangka dan Korban | Rights of Suspects and Victims
+Narkotika | Narcotics
+Pencemaran Nama Baik | Defamation
+Pencurian | Theft
+Penganiayaan | Assault
+Penipuan | Fraud
+Cari tulisan | Search articles
+Cari | Search
+Literasi hukum pidana | Criminal law literacy
+Paham pasal, | Know the law,
+tahu hakmu. | know your rights.
+Penjelasan hukum pidana Indonesia dalam bahasa sehari-hari, lengkap dengan pasal dan sumbernya. | Explanations of Indonesian criminal law in everyday language, complete with articles and sources.
+Pidana dan perdata | Criminal and civil law
+Kenali jalurnya | Know the path
+sebelum melangkah. | before you take a step.
+Setiap perkara punya aturan dan prosedur sendiri. Mulai dari gambaran umumnya. | Every case has its own rules and procedures. Start with the general picture.
+Lihat perbedaannya | See the differences
+Bantuan hukum | Legal aid
+Kamu tidak harus | You don't have to
+menghadapinya sendiri. | face it alone.
+Lembaga bantuan hukum dan kantor hukum bisa mendampingi. Temukan lewat peta. | Legal aid organizations and law firms can assist you. Find them on the map.
+Buka peta | Open map
+Ceritakan kasus yang kamu hadapi | Tell us about the case you are facing
+Dijawab asisten dari pasal di dokumen hukum yang tersedia. | Answered by the assistant from articles in the available legal documents.
+Saya dipanggil polisi | I have been summoned by the police
+Saya korban penipuan online | I am a victim of online fraud
+Saya dituduh mencemarkan nama baik | I am accused of defamation
+Saya ingin tahu hak tersangka | I want to know the rights of a suspect
+Memahami jalurnya | Understanding the paths
+Satu peristiwa bisa masuk salah satunya, atau keduanya sekaligus. Mengenali jalurnya membantu kamu tahu ke mana melangkah. | One event can fall under either one, or both at once. Knowing the path helps you know where to go next.
+Pidana | Criminal
+Perbuatan yang dilarang undang-undang dan diancam sanksi pidana. Perkaranya ditangani aparat penegak hukum, yaitu kepolisian, kejaksaan, dan pengadilan, atas nama kepentingan umum. Hasilnya dapat berupa pidana penjara, denda, atau pidana lain. | Acts prohibited by law and punishable by criminal sanctions. The case is handled by law enforcement, namely the police, the prosecutor's office, and the courts, in the public interest. The outcome can be imprisonment, a fine, or other criminal penalties.
+Contoh | Examples
+Penipuan · Pencurian · Penganiayaan · Pencemaran nama baik | Fraud · Theft · Assault · Defamation
+Rujukan | References
+KUHP dan KUHAP | Criminal Code (KUHP) and Criminal Procedure Code (KUHAP)
+Perdata | Civil
+Sengketa antara orang atau badan hukum tentang hak dan kewajiban. Pihak yang dirugikan mengajukan gugatan ke pengadilan, lalu hakim memutus siapa yang benar. Hasilnya biasanya ganti rugi atau perintah memenuhi kewajiban. | Disputes between persons or legal entities over rights and obligations. The aggrieved party files a lawsuit in court, and a judge decides who is right. The outcome is usually compensation or an order to fulfil the obligation.
+Ingkar janji · Utang piutang · Sengketa tanah · Warisan | Breach of promise · Debts and receivables · Land disputes · Inheritance
+KUH Perdata dan hukum acara perdata | Civil Code (KUH Perdata) and civil procedure law
+Penipuan, misalnya, dapat dilaporkan sebagai perkara pidana dan sekaligus digugat ganti rugi secara perdata. Situs ini berfokus pada pidana; untuk perdata kami memberi gambaran umum. | Fraud, for example, can be reported as a criminal case and, at the same time, sued for compensation in a civil case. This site focuses on criminal law; for civil law we only give a general overview.
+Ceritakan kasusmu | Tell us about your case
+Cari bantuan hukum | Find legal aid
+Situasi umum | Common situations
+Mulai dari situasimu | Start from your situation
+Pilih yang paling mirip dengan keadaanmu. Kami carikan tulisan yang relevan. | Choose the one closest to your circumstances. We will find relevant articles for you.
+Tiap topik menjelaskan aturan, hak, dan langkah yang bisa kamu ambil. | Each topic explains the rules, your rights, and the steps you can take.
+2 tulisan | 2 articles
+1 tulisan | 1 article
+Tulisan terbaru | Latest articles
+Setiap tulisan mencantumkan tanggal pembaruan, karena aturan bisa berubah. | Every article lists its update date, because rules can change.
+Penipuan Pidana vs Wanprestasi Perdata: Cara Membedakannya | Criminal Fraud vs Civil Breach of Contract: How to Tell Them Apart
+Mengenali unsur rangkaian kebohongan atau tipu muslihat sejak awal dibandingkan sekadar ingkar janji dalam kontrak atau utang piutang. | Recognizing the elements of a series of lies or deceit from the outset, as opposed to a mere breach of promise in a contract or debt.
+Diperbarui | Updated
+12 Desember 2026 | December 12, 2026
+Tindak Pidana Penganiayaan, Bukti Visum, dan Hak Korban | The Crime of Assault, Medical Examination (Visum) Evidence, and Victims' Rights
+Memahami pengertian penganiayaan, pentingnya pemeriksaan medis/visum, serta perbedaan tingkat luka dalam proses hukum. | Understanding what assault means, the importance of a medical examination (visum), and the differences in the degree of injury in legal proceedings.
+Dasar Aturan Pencurian, Pemberatan, dan Nilai Kerugian | Legal Basis for Theft, Aggravating Factors, and the Value of Loss
+Mengenali unsur pokok mengambil barang milik orang lain, faktor pemberatan, serta peran nilai kerugian dalam sistem pidana. | Recognizing the core elements of taking another person's property, aggravating factors, and the role of the value of loss in the criminal system.
+Memahami Batas Kritik, Opini Publik, dan Pencemaran Nama Baik | Understanding the Limits of Criticism, Public Opinion, and Defamation
+Kapan suatu pernyataan atau unggahan dinilai sebagai kritik yang dilindungi, dan kapan berpotensi melanggar ketentuan pidana. | When a statement or post is considered protected criticism, and when it may violate criminal provisions.
+Kata para ahli | What the experts say
+Kutipan singkat, selalu dengan nama, latar belakang, dan tautan sumber yang bisa kamu periksa. | Short quotes, always with a name, background, and a source link you can check.
+KUHP & Pemidanaan | Criminal Code & Sentencing
+“Pemidanaan modern menempatkan keadilan restoratif, perlindungan korban, dan proporsionalitas sebagai rujukan utama agar sanksi pidana tidak sekadar membalas.” | “Modern sentencing places restorative justice, victim protection, and proportionality as its main reference points so that criminal sanctions are not merely retribution.”
+Dr. Harkristuti Harkrisnowo, S.H., M.A., Ph.D. | Dr. Harkristuti Harkrisnowo, S.H., M.A., Ph.D.
+Guru Besar Hukum Pidana & Hak Asasi Manusia | Professor of Criminal Law & Human Rights
+JDIH BPK - UU No. 1 Tahun 2023 (KUHP) | JDIH BPK - Law No. 1 of 2023 (KUHP)
+KUHAP & Hak Tersangka | KUHAP & Rights of Suspects
+“Setiap warga negara yang berhadapan dengan proses peradilan pidana berhak atas informasi yang jelas, pendampingan hukum, serta perlakuan yang menjunjung asas praduga tak bersalah.” | “Every citizen facing the criminal justice process has the right to clear information, legal assistance, and treatment that upholds the presumption of innocence.”
+Prof. Dr. Topo Santoso, S.H., M.H. | Prof. Dr. Topo Santoso, S.H., M.H.
+Pakar Hukum Pidana & Hukum Acara Pidana | Expert in Criminal Law & Criminal Procedure
+JDIH BPK - Regulasi Hukum Acara Pidana | JDIH BPK - Criminal Procedure Regulations
+ITE & Pidana Khusus | ITE & Special Criminal Law
+“Penafsiran delik informasi dan transaksi elektronik perlu berhati-hati dan berbasis bukti digital yang sah agar ruang berekspresi publik tidak tergerus.” | “The interpretation of offenses under the electronic information and transactions law needs to be cautious and based on valid digital evidence so that public space for expression is not eroded.”
+Dr. Chairul Huda, S.H., M.H. | Dr. Chairul Huda, S.H., M.H.
+Ahli Hukum Pidana | Criminal Law Expert
+JDIH BPK - UU ITE & Perubahan | JDIH BPK - ITE Law & Amendments
+Lihat semua pendapat ahli | See all expert opinions
+Tentang situs ini | About this site
+Apakah ini nasihat hukum? | Is this legal advice?
+Bukan. Isinya informasi umum untuk edukasi. Untuk masalah yang sedang kamu hadapi, temui advokat atau lembaga bantuan hukum. | No. The content is general information for education. For the problem you are facing, see a lawyer or a legal aid institution.
+Aturan mana yang dipakai? | Which rules apply?
+KUHP baru (UU 1/2023), KUHAP baru (UU 20/2025), dan UU 1/2026, yang berlaku sejak 2 Januari 2026. Perbuatan sebelum tanggal itu perlu dilihat waktu kejadiannya. | The new KUHP (Law 1/2023), the new KUHAP (Law 20/2025), and Law 1/2026, in force since January 2, 2026. Acts committed before that date must be assessed according to when they occurred.
+Bagaimana saya tahu kutipan ahli itu benar? | How do I know the expert quotes are genuine?
+Setiap kutipan menyertakan nama, latar belakang, dan tautan sumbernya. Klik tautan itu untuk membaca konteks lengkapnya. | Every quote includes the name, background, and a source link. Click the link to read the full context.
+Langkah berikutnya | Next steps
+Butuh pendamping hukum? | Need legal assistance?
+Lihat lembaga bantuan hukum dan kantor hukum di peta, lalu periksa rating dan ulasannya sebelum menghubungi. | Browse legal aid institutions and law firms on the map, then check their ratings and reviews before contacting them.
+Buka peta bantuan hukum | Open the legal aid map
+Edukasi hukum pidana Indonesia dalam bahasa sehari-hari, lengkap dengan pasal dan sumbernya. | Education on Indonesian criminal law in everyday language, complete with articles and sources.
+Panduan | Guides
+Bantuan | Help
+Pidana atau perdata | Criminal or civil
+Semua topik | All topics
+© 2026 MelekPidana | © 2026 MelekPidana
+Beranda | Home
+Kembali ke atas | Back to top
+Riwayat | History
+Hapus semua | Delete all
+Belum ada percakapan. Pertanyaan yang kamu kirim ke asisten tersimpan di sini, hanya di browser ini. | No conversations yet. Questions you send to the assistant are saved here, only in this browser.
+Apa kasus yang kamu hadapi? | What case are you facing?
+Ceritakan singkat. Aku carikan pasal yang relevan dari dokumen hukum yang tersedia. | Tell me briefly. I'll look for the relevant articles in the available legal documents.
+Apa hak tersangka saat diperiksa polisi? | What are a suspect's rights during police questioning?
+Apa beda saksi dan tersangka? | What is the difference between a witness and a suspect?
+Ke mana mencari bantuan hukum gratis? | Where can I find free legal aid?
+Tulis pertanyaanmu | Write your question
+Hak Dasar Tersangka dan Terdakwa Saat Pemeriksaan | Basic Rights of Suspects and Defendants During Examination
+Salin tautan | Copy link
+Di halaman ini | On this page
+Dalam sistem peradilan pidana Indonesia yang mengacu pada ketentuan hukum acara pidana (UU No. 20 Tahun 2025 tentang KUHAP) dan asas pemidanaan modern (UU No. 1 Tahun 2023 tentang KUHP), setiap orang yang diperiksa berhak diperlakukan secara bermartabat dan menjunjung asas praduga tak bersalah hingga adanya putusan pengadilan yang berkekuatan hukum tetap. | In Indonesia's criminal justice system, which refers to the provisions of criminal procedure law (Law No. 20 of 2025 on KUHAP) and the principles of modern sentencing (Law No. 1 of 2023 on KUHP), every person being examined has the right to be treated with dignity and with respect for the presumption of innocence until there is a court decision with permanent legal force.
+Hak Utama yang Perlu Diketahui | Key Rights You Should Know
+Pendampingan hukum: | Legal assistance:
+Hak menghubungi dan didampingi advokat atau penasihat hukum sejak tahap pemeriksaan awal. | The right to contact and be accompanied by an advocate or legal counsel from the initial examination stage.
+Informasi sangkaan jelas: | Clear information on the accusation:
+Hak mengetahui perbuatan apa yang dipersangkakan dengan bahasa yang mudah dipahami. | The right to know what act you are suspected of, in language that is easy to understand.
+Perlindungan dari tekanan: | Protection from pressure:
+Pemeriksaan harus bebas dari intimidasi, kekerasan fisik maupun psikis. | The examination must be free from intimidation and from physical or psychological violence.
+Hak atas salinan berita acara: | Right to a copy of the examination record:
+Memastikan isi berita acara pemeriksaan (BAP) sesuai dengan keterangan yang diberikan sebelum menandatangani. | Make sure the contents of the examination record (BAP) match the statement you gave before signing.
+Langkah Praktis | Practical Steps
+Catat waktu pemeriksaan, identitas pemeriksa, dan nama pendamping atau keluarga yang dihubungi. Jika membutuhkan bantuan pendampingan, hubungi LBH atau Posbakum pengadilan setempat. | Note the time of the examination, the examiner's identity, and the names of the companion or family members contacted. If you need legal assistance, contact a legal aid institute (LBH) or the local court's legal aid post (Posbakum).
+Hak Korban dan Saksi dalam Perkara Pidana | Rights of Victims and Witnesses in Criminal Cases
+Korban dan saksi memiliki kedudukan penting dalam mengungkap perkara pidana. Perlindungan terhadap korban tidak berhenti pada pembuktian kesalahan pelaku, tetapi juga menyangkut pemulihan dan rasa aman. | Victims and witnesses play an important role in uncovering criminal cases. Protecting victims does not stop at proving the offender's guilt; it also concerns recovery and a sense of safety.
+Bentuk Perlindungan dan Hak | Forms of Protection and Rights
+Keamanan pribadi dan keluarga: | Personal and family safety:
+Perlindungan dari ancaman atau teror pihak tertentu selama proses berjalan. | Protection from threats or terror by certain parties while the process is ongoing.
+Informasi perkembangan perkara: | Case progress information:
+Hak mengetahui status penanganan laporan hingga proses persidangan. | The right to know the status of the handling of the report through to the trial.
+Pendampingan dan pemulihan: | Assistance and recovery:
+Akses dukungan psikologis, medis, serta mekanisme ganti rugi atau restitusi sesuai ketentuan yang berlaku. | Access to psychological and medical support, as well as compensation or restitution mechanisms in accordance with applicable provisions.
+Simpan seluruh bukti kejadian, dokumen medis bila ada luka, serta nomor tanda terima laporan kepolisian sejak awal. | Keep all evidence of the incident, medical documents if there are injuries, and the police report receipt number from the start.
+Penyalahgunaan Narkotika, Rehabilitasi, dan Peredaran Gelap | Narcotics Abuse, Rehabilitation, and Illicit Trafficking
+Perkara narkotika memerlukan ketepatan fakta dan pembuktian sejak tahap awal karena konsekuensi hukumnya sangat berat. Hukum membedakan secara tegas antara pihak yang menyalahgunakan untuk diri sendiri dan pihak yang memproduksi, mengedarkan, atau memperjualbelikan narkotika. | Narcotics cases require factual accuracy and proof from the earliest stage because the legal consequences are very severe. The law clearly distinguishes between those who abuse narcotics for themselves and those who produce, distribute, or trade in them.
+Poin Penting yang Sering Disalahpahami | Key Points That Are Often Misunderstood
+Penyalahguna vs pengedar: | Abuser vs dealer:
+Kepemilikan, penguasaan, atau peran dalam transaksi dinilai berdasarkan fakta dan barang bukti yang terungkap. | Possession, control, or a role in a transaction is assessed based on the facts and evidence revealed.
+Asesmen terpadu dan rehabilitasi: | Integrated assessment and rehabilitation:
+Penyalahguna atau pecandu dapat mengajukan permohonan asesmen untuk menilai peluang rehabilitasi medis dan sosial sesuai syarat perundang-undangan. | Abusers or addicts may apply for an assessment to evaluate the opportunity for medical and social rehabilitation in accordance with statutory requirements.
+Hak didampingi penasihat hukum: | Right to legal counsel:
+Pendampingan hukum sejak awal sangat krusial agar hak prosedural dan fakta keadaan terpenuhi secara proporsional. | Legal assistance from the start is crucial so that procedural rights and the facts of the situation are addressed proportionally.
+Perdebatan di ruang publik maupun media sosial sering bersinggungan dengan isu pencemaran nama baik. Dalam kerangka hukum pidana modern, penilaian suatu pernyataan tidak dilakukan secara serampangan, melainkan melihat konteks, fakta, serta tujuan penyampaiannya. | Debates in public spaces and on social media often touch on the issue of defamation. Under the modern criminal law framework, a statement is not judged carelessly; instead, its context, the facts, and the purpose of its delivery are considered.
+Hal Utama yang Menjadi Perhatian | Main Points of Attention
+Fakta vs opini nilai: | Fact vs value opinion:
+Penyampaian pendapat, evaluasi kinerja, atau kritik kepentingan umum memiliki ruang yang berbeda dengan tuduhan fakta yang menyerang kehormatan. | Expressing opinions, evaluating performance, or criticism in the public interest has a different space from factual accusations that attack someone's honor.
+Sifat delik aduan: | Complaint-based offenses:
+Perkara pencemaran nama baik umumnya berkaitan dengan kepentingan pihak yang merasa dirugikan sehingga memiliki ketentuan khusus terkait pengaduan. | Defamation cases generally relate to the interests of the party who feels harmed, so they have special provisions regarding complaints.
+Bukti digital utuh: | Complete digital evidence:
+Bila menghadapi sengketa unggahan digital, simpan tautan, tangkapan layar penuh beserta waktu, dan konteks percakapan secara lengkap. | If you face a dispute over a digital post, keep the link, full screenshots with timestamps, and the complete context of the conversation.
+Pencurian pada intinya berkaitan dengan perbuatan mengambil barang yang seluruhnya atau sebagian milik orang lain dengan maksud untuk dimiliki secara melawan hukum. Dalam praktiknya, ancaman dan penanganan perkara dipengaruhi oleh cara perbuatan dilakukan, waktu, tempat, serta nilai barang yang diambil. | Theft is essentially the act of taking property that wholly or partly belongs to another person with the intent to possess it unlawfully. In practice, the penalty and handling of a case are affected by how the act was committed, the time, the place, and the value of the property taken.
+Klasifikasi Umum | General Classification
+Pencurian dasar: | Basic theft:
+Pengambilan barang tanpa hak dengan unsur melawan hukum. | Taking property without right, with an element of unlawfulness.
+Pencurian dengan pemberatan: | Aggravated theft:
+Terjadi dalam kondisi tertentu yang memperberat ancaman pidana, misalnya dilakukan pada malam hari, bersama-sama, atau dengan merusak tempat/pengaman. | Occurs under certain conditions that increase the criminal penalty, for example at night, jointly with others, or by breaking a place or its security.
+Pencurian dengan kekerasan: | Theft with violence:
+Disertai kekerasan atau ancaman kekerasan terhadap orang sebelum, pada saat, atau setelah pengambilan. | Accompanied by violence or threats of violence against a person before, during, or after the taking.
+Dalam penyesuaian sistem pemidanaan terbaru (termasuk UU No. 1 Tahun 2026 tentang Penyesuaian Pidana), proporsionalitas dan nilai kerugian juga menjadi pertimbangan penting dalam kebijakan hukum pidana. | In the latest adjustment of the sentencing system (including Law No. 1 of 2026 on Criminal Adjustment), proportionality and the value of loss are also important considerations in criminal law policy.
+Penganiayaan berkaitan dengan perbuatan yang dengan sengaja menimbulkan rasa sakit, luka, atau merugikan kesehatan orang lain. Dalam proses pembuktian, kondisi medis korban merupakan salah satu alat bukti penting untuk menilai tingkat keseriusan perbuatan. | Assault concerns an act that intentionally causes pain, injury, or harm to another person's health. In the process of proof, the victim's medical condition is one of the important pieces of evidence for assessing the seriousness of the act.
+Langkah Penting Saat Terjadi Peristiwa | Important Steps When an Incident Occurs
+Pemeriksaan medis segera: | Immediate medical examination:
+Segera periksakan diri ke fasilitas kesehatan atau rumah sakit dan minta prosedur visum sesuai alur penanganan perkara bila diperlukan. | Get yourself examined at a health facility or hospital right away and request a visum procedure in line with the case-handling process if needed.
+Amankan bukti pendukung: | Secure supporting evidence:
+Catat waktu dan lokasi kejadian, simpan identitas saksi yang melihat langsung, serta dokumentasikan kondisi secara wajar. | Note the time and location of the incident, keep the identities of eyewitnesses, and document the condition in a reasonable way.
+Hak atas perlindungan: | Right to protection:
+Korban berhak melapor secara resmi dan memperoleh informasi mengenai tahapan penanganan perkara. | Victims have the right to file an official report and to receive information about the stages of case handling.
+Salah satu pertanyaan paling sering muncul di masyarakat adalah membedakan penipuan yang masuk ranah pidana dengan wanprestasi (ingkar janji) yang umumnya berada pada ranah perdata. | One of the most frequently asked questions among the public is how to distinguish fraud, which falls in the criminal domain, from breach of contract (wanprestasi), which generally falls in the civil domain.
+Perbedaan Pokok | Main Differences
+Niat dan tipu muslihat sejak awal: | Intent and deceit from the start:
+Penipuan ditandai adanya rangkaian kebohongan, nama/identitas palsu, atau tipu muslihat yang menggerakkan orang lain menyerahkan barang atau uang. | Fraud is marked by a series of lies, a false name/identity, or deceit that moves another person to hand over goods or money.
+Wanprestasi / ingkar janji: | Breach of contract (wanprestasi) / breach of promise:
+Umumnya bermula dari hubungan hukum atau kesepakatan yang sah, lalu salah satu pihak terlambat, kurang memenuhi, atau tidak melaksanakan kewajiban sesuai perjanjian. | It generally begins from a valid legal relationship or agreement, after which one party is late, falls short, or fails to perform its obligations under the agreement.
+Dokumen yang Perlu Disimpan | Documents to Keep
+Simpan bukti transfer, kwitansi atau perjanjian, riwayat komunikasi lengkap, serta identitas pihak yang bertransaksi agar alur peristiwa dapat dinilai secara objektif. | Keep proof of transfer, receipts or agreements, the complete communication history, and the identity of the parties to the transaction so that the course of events can be assessed objectively.
+Rujukan regulasi hukum pidana Indonesia yang berlaku sejak 2 Januari 2026, disusun agar mudah dibaca dan diperiksa sumbernya. | References to Indonesian criminal law regulations in force since January 2, 2026, organized to be easy to read and to verify at the source.
+Berlaku sejak 2 Januari 2026 | In force since January 2, 2026
+UU No. 1 Tahun 2023 | Law No. 1 of 2023
+Kitab Undang-Undang Hukum Pidana (KUHP) | Criminal Code (KUHP)
+Mengatur perbuatan yang dilarang, pertanggungjawaban pidana, jenis pidana, serta pendekatan keadilan restoratif dan pemidanaan modern. | Regulates prohibited acts, criminal liability, types of punishment, and the restorative justice and modern sentencing approaches.
+UU No. 20 Tahun 2025 | Law No. 20 of 2025
+Kitab Undang-Undang Hukum Acara Pidana (KUHAP) | Criminal Procedure Code (KUHAP)
+Mengatur alur dan tata cara proses pidana mulai dari penyelidikan, penyidikan, penuntutan, hak tersangka/terdakwa, hingga persidangan. | Regulates the flow and procedures of the criminal process from inquiry, investigation, and prosecution to the rights of suspects/defendants and the trial.
+UU No. 1 Tahun 2026 | Law No. 1 of 2026
+Penyesuaian Pidana | Criminal Adjustment
+Menyelaraskan ancaman pidana, kategori denda, dan ketentuan peralihan agar selaras dengan sistem pemidanaan nasional terbaru. | Aligns criminal penalties, fine categories, and transitional provisions with the latest national sentencing system.
+Sejak | Since
+2 Januari 2026 | January 2, 2026
+, hukum pidana Indonesia berjalan dengan tiga aturan utama berikut. | , Indonesian criminal law has operated under the following three main rules.
+tentang Kitab Undang-Undang Hukum Pidana (KUHP): mengatur perbuatan apa yang dilarang dan ancaman pidananya. | on the Criminal Code (KUHP): regulates which acts are prohibited and their criminal penalties.
+tentang Kitab Undang-Undang Hukum Acara Pidana (KUHAP): mengatur cara perkara pidana diproses, dari penyelidikan sampai pengadilan. | on the Criminal Procedure Code (KUHAP): regulates how criminal cases are processed, from inquiry to trial.
+tentang Penyesuaian Pidana: menyesuaikan ancaman pidana di berbagai undang-undang dengan KUHP baru. | on Criminal Adjustment: adjusts criminal penalties in various laws to the new KUHP.
+Bagaimana dengan perbuatan sebelum 2 Januari 2026? | What about acts committed before January 2, 2026?
+Perbuatan yang terjadi sebelum tanggal itu perlu dilihat waktu kejadiannya. Karena itu, setiap tulisan di situs ini menyebut aturan yang dipakai dan tanggal terakhir diperbarui. | Acts that occurred before that date must be assessed according to when they happened. For that reason, every article on this site states the rules applied and the date it was last updated.
+Landasan dari UUD 1945 | Foundations in the 1945 Constitution
+UUD 1945 bukan tempat aturan pidana, tetapi menjadi landasannya. Pasal 1 ayat (3) menyatakan Indonesia adalah negara hukum, dan Pasal 28D ayat (1) menjamin kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum. | The 1945 Constitution is not where criminal rules are set out, but it is their foundation. Article 1 paragraph (3) states that Indonesia is a state based on law, and Article 28D paragraph (1) guarantees fair legal certainty and equal treatment before the law.
+Tanya Kasusmu (Asisten Hukum) | Ask About Your Case (Legal Assistant)
+Cari Bantuan Hukum & Peta | Find Legal Aid & Map
+Terakhir diperbarui | Last updated
+27 Oktober 2026 | October 27, 2026
+Kalau kamu sedang menghadapi masalah hukum, jangan hanya mengandalkan situs ini. Beberapa tempat untuk mulai mencari pendampingan: | If you are facing a legal problem, don't rely only on this site. Here are some places to start looking for assistance:
+Pos Bantuan Hukum (Posbakum) | Legal Aid Post (Posbakum)
+di pengadilan: layanan konsultasi dasar tanpa biaya. | at the court: free basic consultation services.
+Organisasi Bantuan Hukum (OBH) | Legal Aid Organization (OBH)
+yang terakreditasi: Badan Pembinaan Hukum Nasional (BPHN) menyediakan daftarnya, sesuai UU No. 16 Tahun 2011 tentang Bantuan Hukum. | that are accredited: the National Legal Development Agency (BPHN) provides the list, in accordance with Law No. 16 of 2011 on Legal Aid.
+Lembaga Bantuan Hukum (LBH) | Legal Aid Institute (LBH)
+di kotamu, termasuk LBH kampus dan klinik hukum fakultas hukum. | in your city, including campus LBH and law school legal clinics.
+Lembaga Perlindungan Saksi dan Korban (LPSK) | Witness and Victim Protection Agency (LPSK)
+untuk saksi dan korban yang butuh perlindungan. | for witnesses and victims who need protection.
+Cari situs resmi masing-masing lembaga untuk kontak terbaru, dan pastikan alamat dan nomor yang kamu hubungi benar. | Look up each institution's official website for the latest contact details, and make sure the address and number you contact are correct.
+Peta LBH & Kantor Hukum | Map of LBH & Law Firms
+Jangkauan berbagai daerah di Indonesia. Pilih wilayah, kategori, atau lokasi sekitar Anda. | Coverage of various regions across Indonesia. Choose a region, a category, or a location near you.
+Lokasi Terdekat Saya | My Nearest Location
+Terapkan Daerah | Apply Region
+Surabaya | Surabaya
+Jakarta | Jakarta
+Bandung | Bandung
+Yogyakarta | Yogyakarta
+Medan | Medan
+Makassar | Makassar
+Semua Lokasi | All Locations
+LBH & Posbakum | LBH & Posbakum
+Kantor Hukum | Law Firms
+Layanan bantuan hukum dan pendampingan di Indonesia | Legal aid and assistance services in Indonesia
+Posbakum Pengadilan Negeri | District Court Legal Aid Posts
+Pos bantuan hukum peradilan di Indonesia | Court legal aid posts in Indonesia
+Kantor Hukum & Advokat | Law Firms & Advocates
+Kantor advokat dan konsultasi hukum di Indonesia | Law offices and legal consultation in Indonesia
+Konsultasi Hukum Kampus / LKBH | Campus Legal Consultation / LKBH
+Layanan konsultasi hukum masyarakat di Indonesia | Public legal consultation services in Indonesia
+Menampilkan: | Showing:
+Lembaga Bantuan Hukum (LBH) Indonesia | Legal Aid Institutes (LBH) Indonesia
+. Verifikasi alamat dan jam layanan langsung sebelum menghubungi. | . Verify the address and service hours directly before making contact.
+Buka di Google Maps | Open in Google Maps
+Formulir Informasi dan Pengaduan Bantuan Hukum | Legal Aid Information and Complaint Form
+Kirim ringkasan kebutuhan informasi atau masukan terkait pendampingan hukum. Data dicatat untuk keperluan demo formulir portal. | Send a summary of your information needs or feedback related to legal assistance. Data is recorded for the purposes of the portal form demo.
+Nama Lengkap | Full Name
+Email atau Kontak | Email or Contact
+Topik / Jenis Kebutuhan | Topic / Type of Need
+Informasi Posbakum / LBH | Posbakum / LBH Information
+Hak Pelapor / Terlapor | Rights of Reporter / Reported Party
+Masukan Konten Portal | Portal Content Feedback
+Ringkasan Pertanyaan / Pesan | Summary of Question / Message
+Kirim Formulir | Submit Form
+Disclaimer | Disclaimer
+Isi situs ini bersifat | The content of this site is
+informasi umum untuk edukasi | general information for education
+, bukan nasihat hukum, dan tidak menciptakan hubungan antara advokat dan klien. | , not legal advice, and does not create a lawyer–client relationship.
+Aturan bisa berubah dan setiap kasus punya fakta yang berbeda. Periksa selalu naskah resmi peraturan yang berlaku. | Rules can change and every case has different facts. Always check the official text of the regulations in force.
+Untuk masalah hukum yang nyata, konsultasikan dengan advokat atau lembaga bantuan hukum. | For real legal problems, consult a lawyer or a legal aid institution.
+Kutipan pendapat ahli adalah milik penulis aslinya dan dicantumkan lengkap dengan sumbernya. | Expert opinion quotes belong to their original authors and are presented complete with their sources.
+Kalau kamu menemukan kekeliruan, kabari kami agar segera diperbaiki. | If you find an error, let us know so it can be corrected promptly.
+Istilah Hukum | Legal Terms
+Kamus istilah hukum pidana Indonesia. | Dictionary of Indonesian criminal law terms.
+8 Desember 2026 | December 8, 2026
+Kutipan singkat dari para ahli hukum pidana, selalu disertai topik dan tautan sumber resmi yang bisa kamu periksa sendiri. | Short quotes from criminal law experts, always accompanied by the topic and an official source link you can check yourself.
+Semua Topik | All Topics
+Sumber: JDIH BPK - UU No. 1 Tahun 2023 (KUHP) | Source: JDIH BPK - Law No. 1 of 2023 (KUHP)
+Sumber: JDIH BPK - Regulasi Hukum Acara Pidana | Source: JDIH BPK - Criminal Procedure Regulations
+Sumber: JDIH BPK - UU ITE & Perubahan | Source: JDIH BPK - ITE Law & Amendments
+“Akses terhadap bantuan hukum merupakan hak konstitusional pencari keadilan, khususnya bagi kelompok rentan dan masyarakat tidak mampu.” | “Access to legal aid is a constitutional right of those seeking justice, especially for vulnerable groups and people who cannot afford it.”
+LBH / Posbakum Peradilan | LBH / Court Posbakum
+Layanan Bantuan Hukum & Posbakum | Legal Aid Services & Posbakum
+Sumber: Mahkamah Konstitusi RI | Source: Constitutional Court of Indonesia
+Pengaduan | Complaints
+Pengaduan & Literasi Kasus | Complaints & Case Literacy
+Formulir Pengaduan Kasus | Case Complaint Form
+Sampaikan ringkasan situasi atau pertanyaan kasus Anda secara jelas (minimal 25 karakter). Data disaring otomatis dari spam dan dibatasi maksimal 3 kiriman per 10 menit. | Describe the summary of your situation or case question clearly (minimum 25 characters). Data is automatically filtered for spam and limited to a maximum of 3 submissions per 10 minutes.
+Website | Website
+Nama / Panggilan * | Name / Nickname *
+Kategori Permasalahan * | Problem Category *
+Perlindungan Korban & Kekerasan | Victim Protection & Violence
+Hak Tersangka / Proses Hukum | Suspect Rights / Legal Process
+Penipuan & Kejahatan Digital | Fraud & Digital Crime
+Pencemaran Nama Baik / ITE | Defamation / ITE
+Penganiayaan / Pencurian / Pembegalan | Assault / Theft / Street Robbery
+Lainnya | Other
+Kontak (Email atau No. HP/WA, opsional) | Contact (Email or Phone/WhatsApp No., optional)
+Kota / Kabupaten (opsional) | City / Regency (optional)
+Uraian Singkat Kronologi / Pengaduan * (25–3.000 karakter) | Brief Description of Chronology / Complaint * (25–3,000 characters)
+Saya memahami bahwa pengiriman ini untuk keperluan informasi/literasi hukum dan bukan merupakan nasihat hukum resmi dari advokat/LBH. | I understand that this submission is for legal information/literacy purposes and does not constitute official legal advice from an advocate/LBH.
+Anti-spam aktif • Maks. 3 kirim / 10 menit | Anti-spam active • Max. 3 submissions / 10 minutes
+Kirim Pengaduan | Submit Complaint
+13 Desember 2026 | December 13, 2026
+Alur Perkara | Case Flow
+Setiap tersangka dan terdakwa berhak didampingi penasihat hukum. | Every suspect and defendant has the right to be accompanied by legal counsel.
+Kasusmu sedang di tahap mana? Ketuk salah satu tahap untuk melihat apa yang terjadi dan apa hakmu. | Which stage is your case at? Tap a stage to see what happens and what your rights are.
+Laporan atau Pengaduan | Report or Complaint
+Yang terjadi | What happens
+Peristiwa disampaikan ke polisi. Delik aduan hanya diproses jika korban yang berhak mengadu. | The incident is reported to the police. Complaint-based offenses are only processed if the entitled victim files a complaint.
+Hak tersangka / terdakwa | Rights of the suspect / defendant
+Belum ada status tersangka. Tetap dianggap tidak bersalah. | There is no suspect status yet. You are still presumed innocent.
+Hak korban | Victim's rights
+Melapor, menerima tanda bukti laporan, dan meminta perlindungan. | To report, to receive proof of the report, and to request protection.
+Yang bisa kamu lakukan | What you can do
+Catat waktu, tempat, saksi, dan simpan bukti asli. | Note the time, place, and witnesses, and keep the original evidence.
+Siapkan | Prepare
+KTP, kronologi tertulis, bukti, dan data saksi. | ID card (KTP), a written chronology, evidence, and witness details.
+Contoh: motor dicuri | Example: a motorcycle is stolen
+Pemilik melapor ke polisi membawa STNK dan BPKB. | The owner reports to the police, bringing the vehicle registration (STNK) and ownership book (BPKB).
+Penyelidikan | Inquiry
+Penyelidik mencari tahu apakah peristiwa itu diduga tindak pidana. | Inquirers find out whether the incident is suspected to be a criminal offense.
+Diperlakukan tanpa tekanan atau kekerasan. | To be treated without pressure or violence.
+Menanyakan perkembangan laporan. | To ask about the progress of the report.
+Simpan nomor laporan dan penuhi undangan klarifikasi. | Keep the report number and attend clarification invitations.
+Nomor laporan dan bukti tambahan. | Report number and additional evidence.
+Polisi mengecek lokasi dan rekaman CCTV. | The police check the location and CCTV footage.
+Penyidikan | Investigation
+Penyidik mengumpulkan alat bukti dan menetapkan tersangka. Dapat terjadi penangkapan atau penahanan. | Investigators gather evidence and name a suspect. Arrest or detention may occur.
+Tahu sangkaannya, didampingi advokat, memberi keterangan secara bebas, dan mendapat penerjemah bila perlu. | To know the accusation, to be accompanied by an advocate, to give a statement freely, and to get an interpreter if needed.
+Didampingi saat diperiksa dan mendapat informasi perkembangan perkara. | To be accompanied during examination and to receive information on the case's progress.
+Minta pendampingan bantuan hukum sebelum diperiksa. | Request legal aid assistance before being examined.
+Surat panggilan, identitas, dan nama pendamping. | Summons letter, identification, and the companion's name.
+Terduga pelaku diidentifikasi, saksi diperiksa. | The suspected offender is identified and witnesses are examined.
+Penuntutan | Prosecution
+Penuntut umum meneliti berkas, menyusun surat dakwaan, lalu melimpahkannya ke pengadilan. | The public prosecutor reviews the case file, drafts the indictment, and then transfers it to the court.
+Menerima salinan surat dakwaan. | To receive a copy of the indictment.
+Mengetahui perkembangan dan mengajukan restitusi (ganti rugi). | To know the progress and to request restitution (compensation).
+Siapkan rincian kerugian beserta buktinya. | Prepare a breakdown of losses along with proof.
+Salinan dakwaan dan bukti kerugian. | Copy of the indictment and proof of loss.
+Jaksa mendakwa pelaku dengan pasal pencurian. | The prosecutor charges the offender under the theft article.
+Sidang Pengadilan | Court Trial
+Dakwaan dibacakan, saksi dan bukti diperiksa, lalu tuntutan dan pembelaan disampaikan. | The indictment is read, witnesses and evidence are examined, and then the demand and the defense are presented.
+Membela diri, didampingi advokat, dan menghadirkan saksi yang meringankan. | To defend oneself, to be accompanied by an advocate, and to present mitigating witnesses.
+Memberi kesaksian dengan aman. | To give testimony safely.
+Jawab sesuai yang kamu lihat dan alami sendiri. | Answer according to what you saw and experienced yourself.
+Jadwal sidang dan catatan kejadian. | Trial schedule and notes on the incident.
+Pemilik bersaksi bahwa motor itu miliknya. | The owner testifies that the motorcycle is theirs.
+Putusan | Verdict
+Hakim memutus, antara lain pemidanaan, bebas, atau lepas dari tuntutan. | The judge rules, among other options, conviction, acquittal, or discharge from the charges.
+Menerima, pikir-pikir, atau mengajukan upaya hukum. | To accept, to take time to consider, or to file a legal remedy.
+Mengetahui isi putusan. | To know the content of the verdict.
+Catat tanggal putusan karena batas waktu mulai dihitung. | Note the date of the verdict because deadlines start counting.
+Catatan tanggal putusan dan salinannya. | Notes on the verdict date and a copy of it.
+Hakim memutus setelah menilai alat bukti. | The judge rules after assessing the evidence.
+Upaya Hukum | Legal Remedies
+Banding paling lama 7 hari setelah putusan dijatuhkan. Kasasi paling lama 14 hari sejak putusan dibacakan. Tidak semua putusan bisa dikasasi. | An appeal must be filed within 7 days after the verdict is handed down. A cassation within 14 days of the verdict being read. Not every verdict can be taken to cassation.
+Mengajukan banding atau kasasi sesuai syarat. | To file an appeal or cassation in accordance with the requirements.
+Menyampaikan keberatan kepada penuntut umum. | To submit objections to the public prosecutor.
+Segera konsultasi, jangan menunggu hari terakhir. | Consult right away; don't wait until the last day.
+Salinan putusan dan alasan keberatan. | Copy of the verdict and the grounds for objection.
+Terdakwa keberatan lalu mengajukan banding. | The defendant objects and then files an appeal.
+Pelaksanaan Putusan | Execution of the Verdict
+Putusan berkekuatan hukum tetap dilaksanakan oleh jaksa. | A verdict with permanent legal force is carried out by the prosecutor.
+Diperlakukan manusiawi selama menjalani pidana. | To be treated humanely while serving the sentence.
+Menerima restitusi bila dikabulkan. | To receive restitution if granted.
+Simpan salinan putusan. | Keep a copy of the verdict.
+Putusan berkekuatan hukum tetap. | Verdict with permanent legal force.
+Pidana dijalankan; barang bukti dikembalikan sesuai putusan. | The sentence is carried out; evidence is returned according to the verdict.
+Kirim pengaduan | Submit complaint
+Gambaran umum berdasarkan UU No. 20 Tahun 2025 (KUHAP). Perkara lama bisa masih memakai aturan sebelumnya. Ini bukan nasihat hukum. | A general overview based on Law No. 20 of 2025 (KUHAP). Older cases may still use the earlier rules. This is not legal advice.
+14 Desember 2026 | December 14, 2026
+Perbedaan penipuan pidana dengan wanprestasi perdata, tipu muslihat, serta penyusunan bukti transaksi. | The difference between criminal fraud and civil breach of contract, deceit, and compiling transaction evidence.
+Penjelasan Penipuan | Fraud Explained
+Fitur 01 | Feature 01
+Penipuan vs Wanprestasi | Fraud vs Breach of Contract
+Penipuan memakai tipu muslihat atau nama palsu untuk menggerakkan penyerahan barang/uang, berbeda dari wanprestasi. | Fraud uses deceit or a false name to induce the handing over of goods/money, which differs from breach of contract.
+Fokus: | Focus:
+Tipu muslihat sejak awal vs ingkar janji. | Deceit from the start vs breach of promise.
+Fitur 02 | Feature 02
+Bukti Transaksi dan Komunikasi | Transaction and Communication Evidence
+Simpan bukti transfer, kwitansi atau perjanjian, identitas pihak, dan riwayat percakapan secara lengkap. | Keep proof of transfer, receipts or agreements, the identities of the parties, and the complete conversation history.
+Bukti bayar dan riwayat komunikasi utuh. | Proof of payment and complete communication history.
+Fitur 03 | Feature 03
+Kronologi Runtut dan Konsultasi | Orderly Chronology and Consultation
+Susun urutan kejadian dari penawaran awal hingga kendala terjadi sebelum berkonsultasi ke bantuan hukum. | Arrange the sequence of events from the initial offer to when the problem occurred before consulting legal aid.
+Kronologi runtut dan konsultasi hukum. | Orderly chronology and legal consultation.
+Unsur dasar pencurian, pencurian dengan pemberatan atau kekerasan, serta nilai kerugian. | The basic elements of theft, theft with aggravating circumstances or violence, and the value of loss.
+Penjelasan Pencurian | Theft Explained
+Mengambil Barang Secara Melawan Hak | Taking Property Unlawfully
+Mengambil barang milik orang lain dengan maksud dimiliki secara melawan hukum, berbeda dari sengketa perdata. | Taking another person's property with the intent to possess it unlawfully, which differs from a civil dispute.
+Kepemilikan barang dan niat melawan hak. | Ownership of the property and the intent to act unlawfully.
+Pemberatan, Kekerasan, dan Kerugian | Aggravation, Violence, and Loss
+Cara perbuatan, waktu atau tempat kejadian, serta kekerasan memengaruhi klasifikasi perkara dan nilai kerugian. | The manner of the act, the time or place, and violence affect the classification of the case and the value of loss.
+Tingkatan perbuatan dan nilai kerugian. | Level of the act and value of loss.
+Bukti Hak Milik dan Kronologi | Proof of Ownership and Chronology
+Siapkan bukti kepemilikan atau pembelian barang, saksi, dan kronologi waktu kejadian yang runtut. | Prepare proof of ownership or purchase of the property, witnesses, and an orderly timeline of the incident.
+Bukti kepemilikan dan urutan waktu jelas. | Proof of ownership and a clear timeline.
+Tindak pidana penganiayaan, pemeriksaan medis atau visum, serta hak perlindungan korban. | The crime of assault, medical examination or visum, and victims' right to protection.
+Penjelasan Penganiayaan | Assault Explained
+Sengaja Menimbulkan Luka atau Sakit | Intentionally Causing Injury or Pain
+Perbuatan yang dengan sengaja menimbulkan rasa sakit, luka, atau gangguan kesehatan pada tubuh orang lain. | An act that intentionally causes pain, injury, or a health disturbance to another person's body.
+Kesengajaan dan hubungan sebab akibat. | Intent and causal relationship.
+Pemeriksaan Medis dan Visum | Medical Examination and Visum
+Pemeriksaan medis dan visum menerangkan kondisi serta tingkat luka korban sebagai alat bukti penting. | A medical examination and visum describe the victim's condition and the severity of injuries as important evidence.
+Penanganan medis cepat dan hasil visum. | Prompt medical care and visum results.
+Perlindungan dan Hak Korban | Victim Protection and Rights
+Korban berhak atas perlindungan keselamatan dari ancaman lanjutan serta informasi perkembangan perkara. | Victims have the right to safety protection from further threats and information on the case's progress.
+Perlindungan korban dan akses informasi. | Victim protection and access to information.
+Batasan kritik, opini publik, dan pencemaran nama baik dalam aturan pidana dan informasi elektronik. | The limits of criticism, public opinion, and defamation under criminal and electronic information rules.
+Penjelasan Pencemaran Nama Baik | Defamation Explained
+Kritik, Opini, dan Kehormatan | Criticism, Opinion, and Honor
+Penilaian pernyataan memperhatikan konteks, kepentingan umum, serta pembedaan antara kritik/opini dan tuduhan fakta. | Assessing a statement takes into account its context, the public interest, and the distinction between criticism/opinion and factual accusation.
+Konteks pernyataan dan kepentingan umum. | Context of the statement and public interest.
+Ketentuan Aduan dan Unsur | Complaint Requirements and Elements
+Perkara pencemaran nama baik memiliki aturan khusus terkait pihak yang berhak mengadu dan unsur perbuatan. | Defamation cases have special rules regarding who may file a complaint and the elements of the act.
+Hak pengadu dan pemenuhan unsur perkara. | The complainant's right and fulfilment of the case's elements.
+Bukti Digital Utuh | Complete Digital Evidence
+Simpan tangkapan layar penuh, tautan, waktu unggahan, dan riwayat percakapan tanpa memotong konteks. | Keep full screenshots, links, upload times, and conversation history without cutting off the context.
+Bukti utuh dan konteks percakapan lengkap. | Complete evidence and the full context of the conversation.
+Aturan pidana narkotika, perbedaan penyalahgunaan dengan peredaran gelap, serta asesmen dan rehabilitasi. | Narcotics criminal rules, the difference between abuse and illicit trafficking, and assessment and rehabilitation.
+Penjelasan Narkotika | Narcotics Explained
+Penyalahguna vs Peredaran Gelap | Abuser vs Illicit Trafficking
+Peran penyalahguna atau korban penyalahgunaan dibedakan dari produksi, peredaran, atau jual beli berdasarkan fakta dan bukti. | The role of an abuser or victim of abuse is distinguished from production, distribution, or trading based on facts and evidence.
+Peran dalam peristiwa dan barang bukti. | Role in the incident and the evidence.
+Asesmen Terpadu dan Rehabilitasi | Integrated Assessment and Rehabilitation
+Proses asesmen menilai tingkat ketergantungan dan peluang rehabilitasi medis maupun sosial sesuai ketentuan. | The assessment process evaluates the level of dependency and the opportunity for medical and social rehabilitation in accordance with the rules.
+Pemulihan kesehatan dan kelengkapan dokumen. | Health recovery and completeness of documents.
+Hak Prosedural Pemeriksaan | Procedural Rights During Examination
+Pastikan pendampingan hukum, ketepatan berita acara pemeriksaan, dan hak prosedural terpenuhi sejak awal. | Make sure legal assistance, the accuracy of the examination record, and procedural rights are fulfilled from the start.
+Pendampingan sejak awal dan fakta objektif. | Assistance from the start and objective facts.
+Perbedaan mendasar antara penyalahguna/korban penyalahgunaan dengan pengedar, serta alur asesmen medis dan hukum. | The fundamental difference between abusers/victims of abuse and dealers, and the medical and legal assessment process.
+Panduan hak prosedural tersangka, terdakwa, saksi, dan korban dalam proses peradilan pidana. | A guide to the procedural rights of suspects, defendants, witnesses, and victims in the criminal justice process.
+Penjelasan Hak Tersangka dan Korban | Rights of Suspects and Victims Explained
+Hak Didampingi Penasihat Hukum | Right to Legal Counsel
+Berhak menghubungi dan didampingi advokat sejak pemeriksaan awal serta mendapat penjelasan sangkaan secara jelas. | The right to contact and be accompanied by an advocate from the initial examination and to receive a clear explanation of the accusation.
+Asas praduga tak bersalah dan berita acara akurat. | The presumption of innocence and an accurate examination record.
+Perlindungan Korban dan Saksi | Protection of Victims and Witnesses
+Berhak atas keamanan fisik dan psikis, informasi perkembangan perkara, serta pemulihan atau restitusi sesuai aturan. | The right to physical and psychological security, information on case progress, and recovery or restitution in accordance with the rules.
+Keamanan dari ancaman dan akses informasi perkara. | Safety from threats and access to case information.
+Langkah Awal dan Bantuan | First Steps and Assistance
+Catat jadwal panggilan, kronologi kejadian, dan arsip bukti sejak awal, serta hubungi Posbakum atau LBH. | Note the summons schedule, the chronology of events, and an archive of evidence from the start, and contact Posbakum or LBH.
+Kronologi tertulis dan pendampingan hukum. | Written chronology and legal assistance.
+Memahami hak didampingi penasihat hukum, asas praduga tak bersalah, serta hak memperoleh informasi yang jelas selama proses pemeriksaan. | Understanding the right to legal counsel, the presumption of innocence, and the right to clear information during the examination process.
+Perlindungan fisik dan psikis, hak mendapatkan informasi perkembangan perkara, serta upaya pemulihan kerugian bagi korban tindak pidana. | Physical and psychological protection, the right to receive information on case progress, and efforts to recover losses for victims of crime.

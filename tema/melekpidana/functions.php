@@ -161,3 +161,6 @@ add_filter( 'wp_nav_menu_items', function ( $items, $args ) {
 }, 10, 2 );
 
 require_once get_template_directory() . '/inc/pengaduan.php';
+
+// Dua bahasa manual (Indonesia/Inggris), tanpa terjemahan otomatis.
+require_once get_template_directory() . '/inc/i18n.php';

@@ -472,6 +472,10 @@ function mp_language_list() {
  * Widget bawaan plugin disembunyikan secara visual (tetap dimuat agar mesinnya jalan).
  */
 function mp_language_slot() {
+	if ( function_exists( 'mp_i18n_language_slot' ) ) {
+		mp_i18n_language_slot();
+		return;
+	}
 	if ( shortcode_exists( 'gtranslate' ) ) {
 		?>
 <div class="lang notranslate" translate="no" data-lang-switch>
