@@ -37,3 +37,16 @@ Kalau galat: pastikan Ollama sedang berjalan, `start.bat` masih terbuka, dan ala
 
 ## Catatan
 Riwayat percakapan chatbot tersimpan di browser masing-masing (tidak di repo).
+## Memperbarui tema
+Kalau kamu sudah memasang tema ini dan ada versi baru di GitHub, tarik perubahannya lalu salin ulang temanya. `git pull` saja tidak cukup, karena tema yang dipakai WordPress adalah salinan di folder `htdocs`.
+
+Di folder repo hasil clone, jalankan di PowerShell:
+
+    git pull
+    robocopy "tema\melekpidana" "C:\xampp\htdocs\melekpidana\wp-content\themes\melekpidana" /E
+
+Lalu buka http://localhost/melekpidana/ dan muat ulang satu halaman.
+
+Kalau halaman seperti `/pendapat-ahli/` masih "tidak ditemukan":
+1. Buka Pengaturan > Permalink > Simpan Perubahan satu kali.
+2. Kalau semua halaman selain beranda ikut "tidak ditemukan", aktifkan mod_rewrite di Apache XAMPP: di `C:\xampp\apache\conf\httpd.conf` pastikan baris `LoadModule rewrite_module modules/mod_rewrite.so` tidak diawali `#`, dan di blok `<Directory "C:/xampp/htdocs">` tertulis `AllowOverride All`. Lalu restart Apache dari XAMPP Control Panel.
