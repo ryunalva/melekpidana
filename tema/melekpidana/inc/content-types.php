@@ -95,3 +95,11 @@ function mp_save_meta( $post_id ) {
 }
 add_action( 'save_post_pendapat_ahli', 'mp_save_meta' );
 add_action( 'save_post_post', 'mp_save_meta' );
+
+/** Muat ulang aturan permalink sekali, supaya /pendapat-ahli/ tidak 404 di instalasi baru. */
+add_action( 'init', function () {
+    if ( get_option( 'mp_rewrite_version' ) !== '2' ) {
+        flush_rewrite_rules( false );
+        update_option( 'mp_rewrite_version', '2' );
+    }
+}, 99 );
