@@ -4,7 +4,7 @@ Portal edukasi hukum pidana Indonesia (tema WordPress buatan sendiri) dengan cha
 
 Isi repo:
 - `tema/melekpidana/` : tema WordPress
-- (backend chatbot belum ikut di repo ini)
+- `rag-melekpidana/` : backend chatbot (FastAPI + Ollama + ChromaDB), lengkap dengan data vektor dan dokumen undang-undang
 
 Repo ini tidak berisi database, akun, atau sandi WordPress. Kamu membuat WordPress sendiri di komputermu.
 
@@ -23,17 +23,16 @@ Tema butuh WordPress 6.3 atau lebih baru.
 
 ## 2. Chatbot
 Chatbot hanya tampil kalau alamat situs `localhost` atau `127.0.0.1`.
-1. Pasang Python 3 (centang *Add python.exe to PATH*) dan Ollama (https://ollama.com).
-2. Unduh model, satu per satu: `ollama pull NAMA-MODEL`. Model yang dipakai:
 
-```
-NAME                     ID              SIZE      MODIFIED    
-embeddinggemma:latest    85462619ee72    621 MB    2 weeks ago    
-qwen3:1.7b               8f68893c685c    1.4 GB    2 weeks ago    
-```
-3. Di folder `rag-melekpidana`: jalankan `setup.bat` sekali, lalu `start.bat` dan biarkan jendelanya terbuka.
-4. Buka website dan klik **Tanya kasusmu**. Butuh RAM sekitar 8 GB.
+1. Pasang Python **3.12.10** (samakan minor-nya, mis. 3.12.x; centang *Add python.exe to PATH*) dan Ollama (https://ollama.com).
+2. Unduh dua model. Keduanya wajib, dan embedding harus persis `embeddinggemma` karena data vektor dibuat dengannya:3. Di folder `rag-melekpidana` jalankan `setup.bat` **sekali** (butuh internet, beberapa menit).
+4. Jalankan `start.bat` setiap kali mau memakai chatbot, dan biarkan jendelanya terbuka.
+5. **Jangan jalankan `ingest.bat`.** Data vektor sudah ikut di `chroma_data`, jadi pesan "jalankan ingest.bat" di akhir `setup.bat` boleh diabaikan. Ingest hanya perlu kalau kamu menambah dokumen baru di folder `docs`.
+6. Buka http://localhost/melekpidana/ (bukan alamat lain) dan klik **Tanya kasusmu**.
 
+Butuh RAM sekitar 8 GB. Chatbot berjalan di CPU, jadi pertanyaan pertama lambat karena model baru dimuat.
+
+Kalau galat: pastikan Ollama sedang berjalan, `start.bat` masih terbuka, dan alamat di browser memakai `localhost`.
 
 ## Catatan
 Riwayat percakapan chatbot tersimpan di browser masing-masing (tidak di repo).
