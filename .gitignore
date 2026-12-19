@@ -10,3 +10,7 @@ __pycache__/
 ollama-models/
 Thumbs.db
 .DS_Store
+venv/
+.venv/
+__pycache__/
+*.bak
